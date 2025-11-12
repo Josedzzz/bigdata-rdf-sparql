@@ -1,0 +1,240 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:movie="http://example.org/movie/">
+  <movie:Movie rdf:about="http://example.org/movie/movie/9">
+    <movie:synopsis>Tras desafiar al régimen totalitario del Mago en Oz, Elphaba debe enfrentarse a su identidad como Bruja Mala del Oeste.</movie:synopsis>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >142</movie:duration>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/JonChu">
+        <movie:nationality>American</movie:nationality>
+        <movie:name>Jon M. Chu</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:rating>PG-13</movie:rating>
+    <movie:title>Wicked: for Good</movie:title>
+    <movie:country>United Kingdom, United States of America</movie:country>
+    <movie:format>IMAX</movie:format>
+    <movie:language>English</movie:language>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Fantasy">
+        <movie:genreName>Fantasy</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/1">
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >125</movie:duration>
+    <movie:format>3D</movie:format>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/ScienceFiction">
+        <movie:genreName>Science Fiction</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:title>Tron: Ares</movie:title>
+    <movie:language>English</movie:language>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/JoachimRonning">
+        <movie:nationality>Norwegian</movie:nationality>
+        <movie:name>Joachim Rønning</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:synopsis>New installment in the Tron franchise featuring advanced digital world and human-AI interactions</movie:synopsis>
+    <movie:country>United States of America</movie:country>
+    <movie:rating>PG-13</movie:rating>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/3">
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Horror">
+        <movie:genreName>Horror</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:country>Japan</movie:country>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/ShinobuYaguchi">
+        <movie:nationality>Japanese</movie:nationality>
+        <movie:name>Shinobu Yaguchi</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:language>Japanese</movie:language>
+    <movie:synopsis>Tras la pérdida de su pequeña hija, una mujer encuentra en un mercado de antigüedades una muñeca idéntica a la niña. Al principio la muñeca servirá de consuelo para sobrellevar el duelo, pero pronto su presencia se vuelve aterradora y hostil.</movie:synopsis>
+    <movie:rating>R</movie:rating>
+    <movie:title>Dollhouse</movie:title>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >108</movie:duration>
+    <movie:format>2D</movie:format>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/5">
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:rating>PG</movie:rating>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >98</movie:duration>
+    <movie:country>Germany, United Kingdom</movie:country>
+    <movie:format>2D</movie:format>
+    <movie:synopsis>Edda, una joven ratoncita con grandes sueños de convertirse en piloto de carreras, vive en el vibrante mundo de una feria dirigida por su padre, Erwin.</movie:synopsis>
+    <movie:language>English, German</movie:language>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/WaldemarFast">
+        <movie:nationality>German</movie:nationality>
+        <movie:name>Waldemar Fast</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Animation">
+        <movie:genreName>Animation</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:title>Grand Prix of Europe</movie:title>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/7">
+    <movie:synopsis>La nueva entrega de la franquicia DEPREDADOR está ambientada en un futuro distante, en un planeta remoto, donde un joven depredador desterrado por su clan encuentra una aliada inesperada.</movie:synopsis>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/DanTrachtenberg">
+        <movie:nationality>American</movie:nationality>
+        <movie:name>Dan Trachtenberg</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Action">
+        <movie:genreName>Action</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:title>Predator: Badlands</movie:title>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >118</movie:duration>
+    <movie:rating>R</movie:rating>
+    <movie:genre rdf:resource="http://example.org/movie/genre/ScienceFiction"/>
+    <movie:country>United States of America</movie:country>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:language>English</movie:language>
+    <movie:format>IMAX</movie:format>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/10">
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/RubenFleischer">
+        <movie:nationality>American</movie:nationality>
+        <movie:name>Ruben Fleischer</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:rating>PG-13</movie:rating>
+    <movie:genre rdf:resource="http://example.org/movie/genre/Action"/>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >128</movie:duration>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Thriller">
+        <movie:genreName>Thriller</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:format>2D</movie:format>
+    <movie:country>United States of America</movie:country>
+    <movie:title>Now You See Me: Now You Don't</movie:title>
+    <movie:synopsis>Los Cuatro Jinetes están de regreso… y no vienen solos. Una nueva generación de ilusionistas se une al equipo para llevar la magia al siguiente nivel.</movie:synopsis>
+    <movie:language>English</movie:language>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/8">
+    <movie:format>2D</movie:format>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >150</movie:duration>
+    <movie:country>Korea, Republic of</movie:country>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Documentary">
+        <movie:genreName>Documentary</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:language>Korean</movie:language>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Music">
+        <movie:genreName>Music</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:synopsis>Para celebrar su décimo aniversario, SEVENTEEN emprende una nueva y monumental aventura con su gira mundial [NEW_], que simboliza un nuevo comienzo y un universo infinito de posibilidades.</movie:synopsis>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/Hybe">
+        <movie:nationality>Korean</movie:nationality>
+        <movie:name>Hybe</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:title>Seventeen World Tour [NEW_] In Japan: Live Viewing</movie:title>
+    <movie:rating>PG</movie:rating>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/2">
+    <movie:rating>PG</movie:rating>
+    <movie:language>English, Spanish</movie:language>
+    <movie:format>2D</movie:format>
+    <movie:country>United States of America</movie:country>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/GabrielaCavanagh">
+        <movie:nationality>American</movie:nationality>
+        <movie:name>Gabriela Cavanagh</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/JenniferTiexiera">
+        <movie:nationality>American</movie:nationality>
+        <movie:name>Jennifer Tiexiera</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >95</movie:duration>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:synopsis>REBBECA nos invita al mundo de Becky G. Mientras su carrera alcanza nuevas alturas, Becky explora sus raíces y comparte una historia íntima de pérdida, amor, dolor y sanación.</movie:synopsis>
+    <movie:genre rdf:resource="http://example.org/movie/genre/Documentary"/>
+    <movie:title>Rebbeca: Becky G</movie:title>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/4">
+    <movie:country>United States of America</movie:country>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/DerekCianfrance">
+        <movie:nationality>American</movie:nationality>
+        <movie:name>Derek Cianfrance</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:synopsis>La historia del ladrón de tejados, Jeffrey Manchester, y su tiempo como fugitivo eludiendo la captura.</movie:synopsis>
+    <movie:genre>
+      <movie:Genre rdf:about="http://example.org/movie/genre/Drama">
+        <movie:genreName>Drama</movie:genreName>
+      </movie:Genre>
+    </movie:genre>
+    <movie:language>English</movie:language>
+    <movie:format>2D</movie:format>
+    <movie:title>Roofman</movie:title>
+    <movie:rating>R</movie:rating>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >132</movie:duration>
+  </movie:Movie>
+  <movie:Movie rdf:about="http://example.org/movie/movie/6">
+    <movie:nowShowing rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean"
+    >true</movie:nowShowing>
+    <movie:country>Korea, Republic of</movie:country>
+    <movie:director>
+      <movie:Director rdf:about="http://example.org/movie/director/Wasabimayo">
+        <movie:nationality>Korean</movie:nationality>
+        <movie:name>Wasabimayo</movie:name>
+      </movie:Director>
+    </movie:director>
+    <movie:language>Korean</movie:language>
+    <movie:rating>PG</movie:rating>
+    <movie:title>Twice One in a Million</movie:title>
+    <movie:genre rdf:resource="http://example.org/movie/genre/Music"/>
+    <movie:format>2D</movie:format>
+    <movie:duration rdf:datatype="http://www.w3.org/2001/XMLSchema#int"
+    >120</movie:duration>
+    <movie:genre rdf:resource="http://example.org/movie/genre/Documentary"/>
+    <movie:synopsis>Este documental recorre la primera década de TWICE: años de esfuerzo, giras internacionales y reflexiones sobre su crecimiento, amistad y sueños.</movie:synopsis>
+  </movie:Movie>
+</rdf:RDF>
